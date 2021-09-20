@@ -1,1 +1,1 @@
-<script style color=“red”> I’m trying this for the first time </script>
+<script style color= “red” > I’m trying this for the first time </script>
