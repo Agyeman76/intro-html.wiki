@@ -1,0 +1,1 @@
+<h6><b><I> All rights reserved • <I></b></h6>
